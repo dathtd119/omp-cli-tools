@@ -1,0 +1,8 @@
+{
+  "name": "omp-witr",
+  "version": "0.1.0",
+  "description": "Investigate running processes and ports using witr",
+  "omp": {
+    "extensions": ["./src/main.ts"]
+  }
+}

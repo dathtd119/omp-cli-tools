@@ -1,0 +1,25 @@
+{
+  "name": "omp-cli-tools",
+  "owner": {
+    "name": "dathtd119"
+  },
+  "description": "CLI power tools for oh-my-pi: RTK (token-optimized command output) and witr (process/port investigation)",
+  "plugins": [
+    {
+      "name": "rtk",
+      "description": "Auto-rewrite bash commands through RTK for token-optimized LLM output. Intercepts bash tool calls and pipes them through rtk for compressed, structured output.",
+      "source": "./plugins/rtk",
+      "category": "development",
+      "tags": ["cli", "token-optimization", "bash", "devops"],
+      "homepage": "https://github.com/dathtd119/omp-cli-tools"
+    },
+    {
+      "name": "witr",
+      "description": "Investigate running processes and ports. Trace process ancestry, check resource usage, inspect environment variables, and diagnose CPU/memory issues.",
+      "source": "./plugins/witr",
+      "category": "development",
+      "tags": ["cli", "debugging", "processes", "devops"],
+      "homepage": "https://github.com/dathtd119/omp-cli-tools"
+    }
+  ]
+}

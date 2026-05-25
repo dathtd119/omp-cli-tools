@@ -1,0 +1,8 @@
+{
+  "name": "omp-rtk",
+  "version": "0.1.0",
+  "description": "Auto-rewrite bash commands through RTK for token-optimized LLM output",
+  "omp": {
+    "extensions": ["./src/main.ts"]
+  }
+}
