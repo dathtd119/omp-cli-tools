@@ -4,8 +4,8 @@ Oh My Pi marketplace with two CLI power-tool plugins:
 
 | Plugin | What it does |
 |--------|-------------|
-| **rtk** | Auto-rewrites bash commands through [RTK](https://github.com/contextcraft/rtk) for token-optimized output. Hooks into `tool_call` — no manual `rtk` prefixing needed. |
-| **witr** | LLM-callable tool to investigate running processes and ports via [witr](https://github.com/contextcraft/witr). Trace ancestry, check env, diagnose resource usage. |
+| **rtk** | Auto-rewrites bash commands through [RTK](https://github.com/rtk-ai/rtk) for token-optimized output. Hooks into `tool_call` — no manual `rtk` prefixing needed. |
+| **witr** | LLM-callable tool to investigate running processes and ports via [witr](https://github.com/pranshuparmar/witr). Trace ancestry, check env, diagnose resource usage. |
 
 ## Prerequisites
 
